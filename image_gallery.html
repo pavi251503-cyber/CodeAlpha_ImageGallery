@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="image_gallery.css">
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h1>Interactive Gallery</h1>
+
+        <div class="filter-wrapper">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/10/800/600" alt="Forest Mountains" class="gallery-img">
+                <div class="overlay"><span>Nature</span></div>
+            </div>
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://picsum.photos/id/1011/800/600" alt="Bay Bridge" class="gallery-img">
+                <div class="overlay"><span>Architecture</span></div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/id/1025/800/600" alt="Pug Dog" class="gallery-img">
+                <div class="overlay"><span>Animals</span></div>
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/28/800/600" alt="Forest Road" class="gallery-img">
+                <div class="overlay"><span>Nature</span></div>
+            </div>
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://picsum.photos/id/1048/800/600" alt="Modern Building" class="gallery-img">
+                <div class="overlay"><span>Architecture</span></div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/id/1062/800/600" alt="Butterfly" class="gallery-img">
+                <div class="overlay"><span>Animals</span></div>
+            </div>
+            <!-- Additional Nature Images -->
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/11/800/600" alt="Misty Lake" class="gallery-img">
+                <div class="overlay"><span>Nature</span></div>
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/12/800/600" alt="Sunset Hills" class="gallery-img">
+                <div class="overlay"><span>Nature</span></div>
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/13/800/600" alt="Rocky Coast" class="gallery-img">
+                <div class="overlay"><span>Nature</span></div>
+            </div>
+            
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://picsum.photos/id/1003/800/600" alt="Cathedral Interior" class="gallery-img">
+                <div class="overlay"><span>Architecture</span></div>
+            </div>
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://picsum.photos/id/1004/800/600" alt="City Skyline" class="gallery-img">
+                <div class="overlay"><span>Architecture</span></div>
+            </div>
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://picsum.photos/id/1005/800/600" alt="Old Town" class="gallery-img">
+                <div class="overlay"><span>Architecture</span></div>
+            </div>
+
+            <!-- Additional Animals Images -->
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/id/237/800/600" alt="Golden Retriever" class="gallery-img">
+                <div class="overlay"><span>Animals</span></div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/id/1024/800/600" alt="Hummingbird" class="gallery-img">
+                <div class="overlay"><span>Animals</span></div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/id/1074/800/600" alt="Elephant" class="gallery-img">
+                <div class="overlay"><span>Animals</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn">&#10094;</button>
+        <div class="lightbox-content">
+            <img src="" alt="Popup Image" id="lightbox-img">
+            <div id="lightbox-caption"></div>
+        </div>
+        <button class="nav-btn next-btn">&#10095;</button>
+    </div>
+
+    <script src="image_gallery.js"></script>
+</body>
+</html>
